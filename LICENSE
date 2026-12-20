@@ -1,21 +1,17 @@
-MIT License
+# Disclaimer
 
-Copyright (c) 2026 Shahzeb
+Copyright © 2026 ToolSanta.com
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+ToolSanta is an independent project under active development, designed for convenience, education and quick reference.
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+All formulas, calculations, tools, documentation and software are provided "as is" and without warranties of accuracy, completeness, reliability or suitability for any particular purpose.
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+Users are responsible for independently verifying results and cross-referencing formulas with authoritative sources, applicable codes, standards and professional guidance.
+
+Nothing provided constitutes professional engineering, medical, financial or legal advice.
+
+Use this software at your own risk. To the fullest extent permitted by applicable law, the developer, copyright holders, maintainers and contributors accept no liability for errors, inaccuracies, omissions, data loss, financial losses, damages or other consequences arising from its use or reliance upon its results.
+
+Please report bugs, errors and inaccuracies through the project's GitHub Issues page.
+
+This disclaimer supplements the MIT License.
